@@ -12,7 +12,7 @@ Passo | Ação | Resultados Esperados
 Passo 1 | Acessar a página web do Controle de Caixa. | A tela de "Controle de Caixa" com campos "Login" e "Senha" deve ser exibida.
 Passo 2 | Preencher o campo Login com username não cadastrado. | O Username deve ser preenchido corretamente no campo correspondente.
 Passo 3 | Preencher a Senha. Exemplo: 123456. | A Senha deve ser preenchida corretamente no campo correspondente.
-Passo 4 | Clicar no Botão Entrar. | O usuário não deverá ter acesso ao Menu Principal e uma mensagem de erro (ex: "Usuário ou senha inválidos") deve ser exibida.
+Passo 4 | Clicar no Botão Entrar. | O usuário não deverá ter acesso ao Menu Principal e uma mensagem de erro deve ser exibida.
 
 #### Pós-Condições
 
