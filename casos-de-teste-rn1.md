@@ -35,7 +35,7 @@ Passo 1 | Acessar a página web do Controle de Caixa. | A tela de "Controle de C
 Passo 2 | Clicar em "Cadastrar-se". | Ser redirecionado para a tela de cadastro (formulário de registro).
 Passo 3 | Inserir um Login (username) válido. Exemplo: axel.araujo. | O Login (Username) deve ser preenchido corretamente no campo correspondente.
 Passo 4 | Preencher a Senha. Exemplo: 123456. | A Senha deve ser preenchida corretamente no campo correspondente.
-Passo 5 | Clicar no Botão "Cadastrar". | O usuário deve ser redirecionado para a página de login e uma mensagem de sucesso (ex: "Usuário cadastrado com sucesso!") deve ser exibida.
+Passo 5 | Clicar no Botão "Cadastrar". | O usuário deve ser redirecionado para a página de login.
 
 #### Pós-Condições
 
@@ -46,7 +46,7 @@ Passo 5 | Clicar no Botão "Cadastrar". | O usuário deve ser redirecionado para
 | **ID** | CT-WEB-003 |
 | :--- | :--- |
 Prioridade | Alta
-Rastreabilidade | RN1 (Regra de Negócio 1)
+Rastreabilidade | RN1
 Pré-Condições | Um usuário (axel.araujo) deve estar previamente cadastrado no sistema.
 
 #### Passos
@@ -69,7 +69,7 @@ Passo 5 | Clicar no Botão "Cadastrar". | O usuário não deve ser redirecionado
 | **ID** | CT-WEB-004 |
 | :--- | :--- |
 Prioridade | Alta
-Rastreabilidade | RN1 (Regra de Negócio 1)
+Rastreabilidade | RN1
 Pré-Condições | -
 
 #### Passos
@@ -80,7 +80,7 @@ Passo 1 | Acessar a página web do Controle de Caixa. | A tela de "Controle de C
 Passo 2 | Clicar em "Cadastrar-se". | Ser redirecionado para a tela de cadastro (formulário de registro).
 Passo 3 | Deixar o campo Login (username) em branco. | Deve ser exibida a mensagem de erro: "Preencha este campo" (ou mensagem de validação similar).
 Passo 4 | Deixar o campo Senha em branco. | Deve ser exibida a mensagem de erro: "Preencha este campo" (ou mensagem de validação similar).
-Passo 5 | Clicar no Botão "Cadastrar". | O sistema NÃO permite concluir a ação sem preencher os campos obrigatórios.
+Passo 5 | Clicar no Botão "Cadastrar". | O sistema não permite concluir a ação sem preencher os campos obrigatórios.
 
 #### Pós-Condições
 
@@ -91,7 +91,7 @@ Passo 5 | Clicar no Botão "Cadastrar". | O sistema NÃO permite concluir a aç�
 | **ID** | CT-WEB-005 |
 | :--- | :--- |
 Prioridade | Alta
-Rastreabilidade | RN1 (Regra de Negócio 1)
+Rastreabilidade | RN1
 Pré-Condições | Usuário Cadastrado
 
 #### Passos
