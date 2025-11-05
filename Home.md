@@ -6,6 +6,7 @@ Aqui você encontra a documentação completa de Requisitos e planos.
 
 ### ⚙️Regras de Negócio
 * [Regras de Negócio da Aplicação](Regras-de-Negócio)
+* [Funcionalidades das Telas](Funcionalidades-das-Telas)
 
 ### 🧪Casos de Teste
 * [Casos de Teste RN1](casos-de-teste-rn1)
