@@ -24,16 +24,3 @@ Aqui você encontra a documentação completa de Requisitos e planos.
 
 * [Relatório de Testes Automatizados Web](relatorio-testes-automatizados-web)
 
-* [Evidencias de Testes K6 - auth/register](auth-register)
-
-* [Evidencias de Testes K6 - auth/login](auth-login)
-
-* [Evidencias de Testes K6 - cash/denomination](cash-denomination)
-
-* [Evidencias de Testes K6 - cash/result](cash-result)
-
-* [Evidencias de Testes K6 - review/test](review-test)
-
-* [Evidencias de Testes K6 - review/denomination](review-denomination)
-
-
