@@ -26,3 +26,6 @@ Aqui você encontra a documentação completa de Requisitos e planos.
 
 * [Testes de Performance Web](teste-de-performance)
 
+### Relatório de Sessão
+* [Relatório de Sessão](relatorio-de-sessao)
+
