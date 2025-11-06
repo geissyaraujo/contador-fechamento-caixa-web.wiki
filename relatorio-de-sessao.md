@@ -9,16 +9,14 @@ Tamanho da Sessão: | 30 minutos
 
 _Explore_ os fluxos de Login e Contagem de Moedas Ad Hoc
 
-_Com foco_ na Heurística de ELIZABETH TAYLOR (Foco em Aparência, Usabilidade e Carregamento)
+_Com foco_ em Aparência, Usabilidade e Carregamento
 
 _Para validar_ estabilidade e corrigir quebras de usabilidade.
 
 **Notas da Sessão:**
-(I) Tentei a criação de um novo usuário utilizando apenas caracteres especiais no campo login (ex: {"login": "!@#$%", "senha": "SenhaValida123"}).
-(R) BUG CRÍTICO: O frontend permitiu o cadastro, e o sistema criou o usuário. Isso sugere que o backend (POST /auth/register) não está validando o campo, permitindo o registro de dados inválidos na base. (Defeito formalizado como Bug 014).
-
-**Defeitos**
-
-1. Defeitos:	1. O formulário de Cadastro da Aplicação Web permite a criação de usuários com logins compostos apenas por caracteres especiais (ex: !@#$%). Esta falha se origina na ausência de validação no backend (POST /auth/register) e deve ser corrigida na API para garantir a integridade dos dados e a segurança.
-
-<img width="1359" height="725" alt="image" src="https://github.com/user-attachments/assets/63af7abe-e8d4-4e5a-be1a-b1555a448699" />
+(I)	Completei o fluxo de cadastro de usuário, o usuário foi redirecionado para a página de login, mas não apareceu nenhuma mensagem de sucesso.
+(R)	RISCO DE USABILIDADE/FEEDBACK: Após o cadastro, o sistema redireciona o usuário diretamente para a tela de Login. A ausência de uma mensagem de confirmação de sucesso pode gerar dúvidas no usuário sobre se a ação foi concluída. 
+(I)	Simulei o fluxo de contagem de notas/moedas. Inseri a quantidade 10 para R$ 200,00, cliquei em "Confirmar e Próximo" e comecei a inserir a inserir as quantidades para a nota de R$ 100,00, no entanto, percebi que se eu quisesse voltar para editar a quantidade das notas, não era possível.
+(R)	RISCO DE USABILIDADE/FLUXO: Percebi que se eu errasse o valor não haveria um botão simples de "Voltar" ou "Anterior" para corrigir o dado. Isso forçaria o usuário a cancelar a contagem e recomeçar. 
+(I) | Finalizei a simulação de contagem e cheguei à tela de Revisão, onde verifiquei que não existe nenhum botão para confirmar saldo e/ou finalizar a sessão.
+(R) | RISCO DE FLUXO DE NEGÓCIO: Após revisar os valores, não há um botão explícito para o usuário confirmar o cálculo e finalizar a sessão de contagem. A ausência desse botão de confirmação compromete a integridade do fluxo de trabalho e pode deixar o registro em um estado "inacabado". 
