@@ -24,3 +24,5 @@ Aqui você encontra a documentação completa de Requisitos e planos.
 
 * [Relatório de Testes Automatizados Web](relatorio-testes-automatizados-web)
 
+* [Testes de Performance Web](teste-de-performance)
+
